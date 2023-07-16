@@ -3,7 +3,6 @@
 
 # Ignore IDE-specific files and directories
 .idea/
-.vscode/
 
 # Ignore generated documentation
 /docs
@@ -13,6 +12,5 @@
 /vendor
 
 # Ignore user-specific files
-/.env
-/.env.*
 /.config
+config.bat
